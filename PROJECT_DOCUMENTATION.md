@@ -365,15 +365,198 @@ VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
 
 ---
 
-## 🔮 Future Roadmap
+## 🔮 Future Works — What Can Be Added or Upgraded
 
-- **Voice Journaling** — Speech-to-text journaling with emotion detection from voice tone
-- **Mood Goal Setting** — Set weekly mood targets and track progress
-- **Community Challenges** — Anonymous group wellness challenges (e.g., "7-day gratitude challenge")
-- **Therapist Integration** — Optional sharing of insights with a therapist
-- **Wearable Integration** — Import heart rate and sleep data for richer emotional context
-- **Progressive Web App** — Offline support and installability
-- **Dark Mode Toggle** — Manual dark/light mode switching
+### 1. 🎤 Voice Journaling with Emotion Detection
+
+**What:** Allow users to record voice journal entries instead of typing. The system would transcribe the audio and additionally analyse **vocal tone, pitch, and pace** to detect emotional state beyond just words.
+
+**Technical Approach:**
+- Web Speech API or Whisper (OpenAI) for speech-to-text transcription
+- Audio feature extraction (pitch variance, speech rate, pause duration) to derive arousal and valence scores
+- Combined text + voice emotional scoring for higher accuracy
+
+**Impact:** Many users find it easier to speak than write, especially during emotional distress. Voice analysis can detect emotions like sadness or anxiety that users might not express in words.
+
+---
+
+### 2. 📊 Advanced Analytics Dashboard
+
+**What:** A richer analytics page with interactive charts showing:
+- **Mood heatmap by time of day** — discover if mornings are harder than evenings
+- **Cluster evolution over weeks** — see how emotional themes shift over months
+- **CBT effectiveness tracking** — average mood improvement per exercise type
+- **Journaling consistency metrics** — entries per week, average word count, longest streak
+- **Correlation analysis** — e.g., "Your mood tends to be 1.5 points higher on days you use breathing exercises"
+
+**Technical Approach:**
+- Use Recharts or D3.js for interactive data visualisation
+- Aggregate queries via Supabase PostgreSQL views
+- Rolling averages and trend calculations on the client
+
+**Impact:** Gives users evidence-based insights into what actually works for them, turning raw data into actionable self-knowledge.
+
+---
+
+### 3. 🎯 Mood Goal Setting & Achievement System
+
+**What:** Let users set personalised weekly mood goals (e.g., "I want my average mood to be 6+ this week") and track progress toward them. Include a gentle **achievement/badge system** that rewards consistency without creating pressure.
+
+**Possible badges:**
+- 🌱 "First Bloom" — Complete your first journal entry
+- 🔥 "Week Warrior" — 7-day journaling streak
+- 🧘 "Calm Collector" — Complete 5 breathing exercises
+- 💡 "Pattern Spotter" — View 4 weekly insights
+- 🌈 "Mood Lifter" — Achieve a positive mood shift in 3 CBT sessions
+- 🏔️ "Summit" — Reach your mood goal for 3 consecutive weeks
+
+**Impact:** Gamification (done sensitively) increases user engagement and creates positive reinforcement loops for healthy habits.
+
+---
+
+### 4. 🤝 Therapist Integration Mode
+
+**What:** An optional mode where users can **share a read-only summary** of their MindEase data with a therapist or counsellor. This would generate a structured PDF or secure link containing:
+- Mood trends over the past month
+- Dominant emotional clusters
+- CBT session history with mood deltas
+- Drift flag timeline
+- Top emotional vocabulary
+
+**Technical Approach:**
+- Generate a time-limited, encrypted shareable link
+- PDF export using a library like `jspdf` or `react-pdf`
+- Therapist view is read-only — no write access
+
+**Impact:** Bridges the gap between self-help and professional support. Therapists get structured data about their client's emotional patterns between sessions, making therapy more efficient.
+
+---
+
+### 5. 📱 Progressive Web App (PWA) & Offline Support
+
+**What:** Make MindEase installable as a PWA with full offline support:
+- **Offline journaling** — write entries without internet, sync when reconnected
+- **Cached CBT exercises** — all interactive exercises work offline (breathing, thought wizard, behavioural activation, distortion detector)
+- **Push notifications** — daily check-in reminders, streak alerts, weekly insight notifications
+- **Home screen installation** — "Add to Home Screen" prompt
+
+**Technical Approach:**
+- Service Worker with Workbox for caching strategies
+- IndexedDB for offline data storage
+- Background Sync API for deferred database writes
+- Web Push API for notifications
+
+**Impact:** Mental health support should be available even without internet. Many users in rural India and developing regions have intermittent connectivity.
+
+---
+
+### 6. 🧠 Enhanced AI Capabilities
+
+#### a) Personalised AI Memory
+**What:** Allow the AI companion to remember key themes across sessions (with user consent). Instead of starting fresh each time, the AI could say: *"Last week you mentioned feeling overwhelmed at work. How has that been since?"*
+
+**Technical Approach:**
+- Store a rolling summary of key themes in the user's profile
+- Feed the summary into the system prompt as long-term context
+- User can clear AI memory at any time
+
+#### b) AI-Generated CBT Homework
+**What:** After each CBT session, the AI generates a personalised "homework" assignment for the user to practice before the next session. Example: *"This week, notice when you use all-or-nothing language and write down one alternative thought each time."*
+
+#### c) Sentiment-Aware Journaling Prompts
+**What:** Instead of a generic "What's on your mind?", the journal could offer **AI-generated prompts based on recent emotional patterns**:
+- If dominant cluster is isolation: *"Who is someone you felt connected to recently, even briefly?"*
+- If dominant cluster is self-criticism: *"What is something you did well today, even if it feels small?"*
+- If mood is trending up: *"What contributed to your mood improving this week?"*
+
+#### d) Multi-Model AI Support
+**What:** Support multiple AI providers (OpenAI, Anthropic Claude, Google Gemini, local LLMs) so users can choose their preferred model or the system can fall back to alternatives.
+
+**Impact:** Deeper personalisation makes the AI feel like a true companion rather than a generic chatbot.
+
+---
+
+### 7. 🌍 Community & Social Features (Privacy-Preserving)
+
+#### a) Anonymous Support Circles
+**What:** Optional, anonymous group spaces where users can share experiences and support each other. Users are identified only by their aliases (e.g., "GladWave508"). Strict moderation via AI content filtering.
+
+#### b) Shared Wellness Challenges
+**What:** Time-limited community challenges that users can opt into:
+- "7-Day Gratitude Challenge" — write one thing you're grateful for daily
+- "Breathing Week" — complete one breathing exercise per day
+- "Connection Challenge" — reach out to one person each day
+
+#### c) Mood Weather Map
+**What:** An anonymised, aggregated view showing the emotional "weather" of the MindEase community. No individual data is exposed — just aggregate trends like *"62% of users reported improved mood today"*.
+
+**Impact:** Reduces feelings of isolation ("I'm not the only one struggling") while maintaining strict anonymity.
+
+---
+
+### 8. ⌚ Wearable & Biometric Integration
+
+**What:** Import data from wearable devices to enrich emotional context:
+- **Heart rate variability (HRV)** — physiological stress indicator
+- **Sleep quality** — duration, restlessness, REM cycles
+- **Step count / activity** — correlation between physical activity and mood
+- **Skin conductance** (for supported devices) — real-time stress detection
+
+**Technical Approach:**
+- Apple HealthKit / Google Health Connect APIs
+- Fitbit Web API, Garmin Connect API
+- Correlation engine that maps biometric data to mood scores
+
+**Impact:** Combines subjective (journal, mood) and objective (biometric) data for a holistic view of mental wellness. Could detect emotional distress before the user is consciously aware of it.
+
+---
+
+### 9. 🏫 Institutional Dashboard
+
+**What:** A separate dashboard for organisations (schools, universities, workplaces) that shows **anonymised, aggregated** wellness metrics:
+- Average mood trends across the organisation
+- Most common emotional clusters
+- CBT exercise adoption rates
+- Drift flag frequency (early warning system)
+
+**Important:** No individual user data is ever exposed. The dashboard only shows statistical aggregates with a minimum cohort size (e.g., 10+ users).
+
+**Impact:** Enables institutions to identify systemic wellness issues (e.g., exam stress spikes, workplace burnout trends) and intervene proactively.
+
+---
+
+### 10. 🔄 Existing Feature Upgrades
+
+| Feature | Upgrade |
+|---------|---------|
+| **Thought Record** | Add an AI step that suggests counter-evidence after the user provides their own, enriching the exercise |
+| **Breathing Exercise** | Add more patterns (box breathing 4-4-4-4, alternate nostril, coherent breathing 5-5) |
+| **Meditation** | Add guided narration tracks (text-to-speech or pre-recorded), body scan meditation, progressive muscle relaxation |
+| **Mood Slider** | Replace numeric slider with a dimensional mood picker (valence × arousal grid) for richer emotional input |
+| **Dashboard** | Add a "mood forecast" based on historical patterns (e.g., "Based on your history, Mondays tend to be harder") |
+| **Journal** | Add rich text formatting, image attachments, and tags/categories |
+| **Insights** | Add AI-generated weekly narrative summaries instead of just cluster data |
+| **Localisation** | Add support for more languages (Urdu, Gujarati, Malayalam, Punjabi, Odia) |
+| **Accessibility** | Full WCAG 2.1 AA compliance, screen reader optimisation, keyboard navigation |
+| **Dark Mode** | Manual dark/light mode toggle with system preference detection |
+
+---
+
+### Priority Matrix
+
+| Priority | Feature | Effort | Impact |
+|----------|---------|--------|--------|
+| 🔴 High | PWA & Offline Support | Medium | Very High |
+| 🔴 High | Voice Journaling | Medium | High |
+| 🔴 High | AI-Generated Prompts | Low | High |
+| 🟡 Medium | Advanced Analytics | Medium | High |
+| 🟡 Medium | Mood Goal Setting | Low | Medium |
+| 🟡 Medium | More Breathing Patterns | Low | Medium |
+| 🟡 Medium | Personalised AI Memory | Medium | High |
+| 🟢 Low | Therapist Integration | High | Medium |
+| 🟢 Low | Wearable Integration | High | Medium |
+| 🟢 Low | Community Features | High | Medium |
+| 🟢 Low | Institutional Dashboard | Very High | Medium |
 
 ---
 
