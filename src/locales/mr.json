@@ -1,0 +1,50 @@
+{
+  "common": {
+    "continue": "पुढे जा",
+    "skip": "वगळा",
+    "confirm": "पक्के करा",
+    "cancel": "रद्द करा",
+    "save": "जतन करा",
+    "back": "मागे",
+    "loading": "लोड होत आहे...",
+    "error": "काहीतरी चूक झाली",
+    "retry": "पुन्हा प्रयत्न करा",
+    "done": "झाले"
+  },
+  "splash": {
+    "tagline": "तुमचे विचार, समजून घेतलेले.",
+    "getStarted": "सुरू करा",
+    "chooseLanguage": "तुमची भाषा निवडा"
+  },
+  "alias": {
+    "title": "तुमचे टोपणनाव निवडा",
+    "subtitle": "MindEase तुम्हाला या नावाने ओळखेल. खरे नाव लागत नाही.",
+    "refresh": "नवीन नावे दाखवा",
+    "confirm": "हे मी आहे"
+  },
+  "firstCheckin": {
+    "greeting": "स्वागत, {{alias}}",
+    "moodQuestion": "तुम्हाला आत्ता कसे वाटत आहे?",
+    "moodSliderLow": "चांगले नाही",
+    "moodSliderHigh": "खूप छान",
+    "journalPrompt": "अजून काही सांगायचे? (पर्यायी)",
+    "journalPlaceholder": "मनात जे येईल ते लिहा...",
+    "submit": "जतन करा आणि पुढे जा"
+  },
+  "explainer": {
+    "card1Title": "कालांतराने तुमचा मूड ट्रॅक करा",
+    "card1Body": "दररोज नोंदवा की तुम्हाला कसे वाटत आहे.",
+    "card2Title": "तुमच्या शब्दांमध्ये पॅटर्न शोधा",
+    "card2Body": "तुमची भाषा आरसा बनते.",
+    "card3Title": "CBT व्यायाम जेव्हा गरज असेल",
+    "card3Body": "पुराव्यावर आधारित तंत्रे.",
+    "getStarted": "चला सुरू करूया"
+  },
+  "tabs": { "home": "होम", "journal": "जर्नल", "insights": "अंतर्दृष्टी", "cbt": "CBT", "settings": "सेटिंग्ज" },
+  "home": { "greeting": "नमस्कार, {{alias}}", "todayMood": "आजचा मूड", "streak": "{{count}} दिवस", "streakEmpty": "आज सुरू करा", "driftLabel": "भावनिक बदल", "driftStable": "स्थिर", "driftMild": "सौम्य बदल", "driftModerate": "लक्षात येण्यासारखा", "driftElevated": "लक्ष द्या", "quickJournal": "जर्नलमध्ये लिहा", "quickCbt": "CBT सुरू करा", "weeklyInsight": "साप्ताहिक अंतर्दृष्टी तयार", "noEntries": "अजून नोंद नाही" },
+  "journal": { "writeTab": "लिहा", "speakTab": "बोला", "moodTab": "मूड", "placeholder": "आज मनात काय?", "recording": "ऐकत आहे...", "tapToRecord": "बोलण्यासाठी टॅप करा", "submit": "नोंद जतन करा", "submitting": "जतन करत आहे...", "success": "नोंद जतन झाली", "empty": "आज काही लिहिले नाही" },
+  "insights": { "title": "अंतर्दृष्टी", "weekOf": "{{date}} चा आठवडा", "dominantCluster": "प्रमुख भावना", "topWords": "सर्वाधिक शब्द", "clusterBreakdown": "भावना विश्लेषण", "insightCta": "CBT सोबत्याबरोबर शोधा", "noInsights": "जर्नलिंग चालू ठेवा", "clusters": { "overwhelm": "अभिभूत", "isolation": "एकटेपणा", "self_criticism": "स्वतःवर टीका", "fear": "भीती", "grief": "दुःख", "positive_anchor": "सकारात्मक" } },
+  "cbt": { "title": "CBT सोबती", "startSession": "सत्र सुरू करा", "exercises": "व्यायाम", "history": "इतिहास", "moodBefore": "सुरू करण्यापूर्वी कसे वाटत आहे?", "moodAfter": "आता कसे वाटत आहे?", "complete": "सत्र संपवा", "thoughtRecord": "विचार नोंद", "cognitiveReframing": "संज्ञानात्मक पुनर्रचना", "behaviouralActivation": "वर्तणूक सक्रियता", "breathing": "श्वसन (4-7-8)", "sessionSaved": "सत्र जतन झाले", "noSessions": "अजून सत्र नाही" },
+  "settings": { "title": "सेटिंग्ज", "language": "भाषा", "alias": "टोपणनाव", "regenerateAlias": "बदला", "notifications": "सूचना", "exportData": "डेटा एक्सपोर्ट", "deleteAll": "सर्व डेटा हटवा", "deleteConfirm": "हे कायमचे हटवेल.", "privacy": "गोपनीयता", "version": "आवृत्ती {{version}}" },
+  "crisis": { "heading": "काही लोकांना कोणाशी बोलणे मदत करते", "body": "या सेवा विनामूल्य आणि गोपनीय आहेत.", "icall": "iCall", "vandrevala": "वंद्रेवाला फाउंडेशन", "dismiss": "बंद करा" }
+}

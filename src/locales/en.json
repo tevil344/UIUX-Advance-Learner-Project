@@ -1,0 +1,338 @@
+{
+  "common": {
+    "continue": "Continue",
+    "skip": "Skip",
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "save": "Save",
+    "back": "Back",
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Try again",
+    "done": "Done",
+    "of": "of",
+    "minutes": "min",
+    "seconds": "sec"
+  },
+  "splash": {
+    "tagline": "Your thoughts, understood.",
+    "getStarted": "Get started",
+    "chooseLanguage": "Choose your language",
+    "anonymousNote": "No account needed. Completely anonymous."
+  },
+  "alias": {
+    "title": "Choose your alias",
+    "subtitle": "This is how MindEase will know you. No real names needed.",
+    "refresh": "Show new names",
+    "confirm": "This is me"
+  },
+  "firstCheckin": {
+    "greeting": "Welcome, {{alias}}",
+    "moodQuestion": "How are you feeling right now?",
+    "moodSliderLow": "Not great",
+    "moodSliderHigh": "Really good",
+    "journalPrompt": "Want to share more? (optional)",
+    "journalPlaceholder": "Write anything that comes to mind...",
+    "submit": "Save and continue"
+  },
+  "explainer": {
+    "card1Title": "Track your mood over time",
+    "card1Body": "Log how you're feeling daily. MindEase spots patterns you might not notice yourself.",
+    "card2Title": "Discover patterns in your words",
+    "card2Body": "Your own vocabulary becomes the mirror — see which emotions show up most in your writing.",
+    "card3Title": "CBT exercises when you need them",
+    "card3Body": "Evidence-based techniques personalised to how you're actually feeling, not generic advice.",
+    "getStarted": "Let's begin"
+  },
+  "tabs": {
+    "home": "Home",
+    "journal": "Journal",
+    "insights": "Insights",
+    "cbt": "CBT",
+    "settings": "Settings",
+    "timeline": "Timeline",
+    "meditation": "Meditate"
+  },
+  "home": {
+    "greeting": "Hey, {{alias}}",
+    "friend": "Friend",
+    "todayMood": "Today's mood",
+    "streak": "{{count}} day streak",
+    "streakEmpty": "Start your streak today",
+    "driftLabel": "Emotional drift",
+    "driftStable": "Stable",
+    "driftMild": "Mild shift",
+    "driftModerate": "Noticeable shift",
+    "driftElevated": "Worth paying attention to",
+    "quickJournal": "Write in your journal",
+    "quickTimeline": "View your mood timeline",
+    "quickCbt": "Start a CBT exercise",
+    "quickMeditate": "Start a meditation",
+    "weeklyInsight": "Your weekly insight is ready",
+    "noEntries": "No entries yet — start journaling to see your dashboard come alive",
+    "quickActions": "Quick actions",
+    "openSafetyCheckin": "Open safety check-in",
+    "intention": {
+      "title": "Today's intention",
+      "placeholder": "What do you want to focus on today?",
+      "setIntention": "Set intention",
+      "suggestions": [
+        "I will be kind to myself today",
+        "I will notice one good thing",
+        "I will take three slow breaths when I feel overwhelmed",
+        "I will reach out to one person I trust",
+        "I will do one small thing that matters to me"
+      ],
+      "changeIntention": "Change",
+      "clear": "Clear"
+    }
+  },
+  "journal": {
+    "writeTab": "Write",
+    "speakTab": "Speak",
+    "moodTab": "Mood",
+    "placeholder": "What's on your mind today?",
+    "recording": "Listening...",
+    "tapToRecord": "Tap to speak",
+    "submit": "Save entry",
+    "submitting": "Saving...",
+    "success": "Entry saved",
+    "empty": "You haven't written anything yet today",
+    "entriesToday": "Entries today: {{count}}",
+    "voiceComingSoon": "Voice journaling will be added next.",
+    "axes": {
+      "valence": "Valence",
+      "arousal": "Arousal",
+      "coping": "Coping",
+      "social": "Social",
+      "risk": "Risk"
+    }
+  },
+  "insights": {
+    "title": "Your insights",
+    "weekOf": "Week of {{date}}",
+    "dominantCluster": "Your dominant theme",
+    "topWords": "Your most-used words",
+    "clusterBreakdown": "Theme breakdown",
+    "insightCta": "Explore this with CBT companion",
+    "openFull": "Open full insight card",
+    "noInsights": "Keep journaling — your first weekly insight will appear after a few entries",
+    "clusters": {
+      "overwhelm": "Overwhelm",
+      "isolation": "Isolation",
+      "self_criticism": "Self-criticism",
+      "fear": "Fear",
+      "grief": "Grief",
+      "positive_anchor": "Positive anchor"
+    }
+  },
+  "cbt": {
+    "title": "CBT companion",
+    "subtitle": "Guided, personalized exercises based on your current emotional signals.",
+    "startSession": "Start a session",
+    "exercises": "All exercises",
+    "exercisesSubtitle": "Pick the style that fits your current state. Each one is short, structured, and designed for real life.",
+    "history": "History",
+    "stepLabel": "Step {{current}} of {{total}}",
+    "moodBefore": "How are you feeling before we start?",
+    "moodAfter": "How are you feeling now?",
+    "complete": "End session",
+    "thoughtRecord": "Thought record",
+    "cognitiveReframing": "Cognitive reframing",
+    "behaviouralActivation": "Behavioural activation",
+    "breathing": "Breathing (4-7-8)",
+    "sessionSaved": "Session saved",
+    "noSessions": "No sessions yet — try your first CBT exercise",
+    "messagePlaceholder": "Share what feels most present right now...",
+    "latestResponse": "Latest response",
+    "fallbackReply": "It sounds like this has felt heavy. What would feel like one kind, manageable step before tomorrow?",
+    "typing": "MindEase is thinking...",
+    "openingFollowup": "When you are ready, share one short sentence about what feels most intense right now.",
+    "deltaUp": "Mood improved by +{{value}}",
+    "deltaDown": "Mood changed by {{value}}",
+    "deltaStable": "Mood stayed steady",
+    "deltaCompact": "delta {{value}}",
+    "sessionSavedSummary": "Session saved. Thank you for showing up for yourself.",
+    "safetyNudge": "You might benefit from a brief safety check-in before continuing.",
+    "duration": {
+      "thoughtRecord": "6-10 min",
+      "cognitiveReframing": "5-8 min",
+      "behaviouralActivation": "5-7 min",
+      "breathing": "2-4 min"
+    },
+    "trend": {
+      "improving": "improving",
+      "stable": "stable",
+      "dipping": "dipping"
+    },
+    "quickPrompts": {
+      "thoughtRecord": {
+        "1": "I keep thinking I messed everything up.",
+        "2": "What is evidence for and against this thought?"
+      },
+      "cognitiveReframing": {
+        "1": "I am assuming the worst and cannot stop.",
+        "2": "Help me spot the distortion in this thought."
+      },
+      "behaviouralActivation": {
+        "1": "I have no motivation for anything today.",
+        "2": "Help me choose one activity under 10 minutes."
+      },
+      "breathing": {
+        "1": "My body feels tense and restless.",
+        "2": "Guide me through one full breathing round."
+      }
+    },
+    "opening": {
+      "thoughtRecord": "What is one automatic thought that showed up today? We will stay with just one thought.",
+      "cognitiveReframing": "What thought has been looping most strongly today? We can look at it slowly together.",
+      "behaviouralActivation": "What is one small meaningful or pleasant activity that has felt hard to start lately?",
+      "breathing": "Before we begin, rate the tension in your body from 1 to 5. Then breathe in for 4, hold for 7, and breathe out for 8."
+    },
+    "exerciseDescriptions": {
+      "thoughtRecord": "Slowly notice one automatic thought and examine what supports it and what softens it.",
+      "cognitiveReframing": "Name the thinking pattern gently, then look for a more balanced way to hold it.",
+      "behaviouralActivation": "Choose one meaningful activity under 10 minutes and place it somewhere real in your week.",
+      "breathing": "Move through three quiet rounds of 4-7-8 breathing and compare tension before and after."
+    },
+    "breathe": {
+      "inhale": "Breathe in",
+      "hold": "Hold",
+      "exhale": "Breathe out",
+      "round": "Round {{current}} of {{total}}",
+      "complete": "Breathing complete",
+      "tensionBefore": "Tension before",
+      "tensionAfter": "Tension after",
+      "start": "Begin breathing",
+      "getReady": "Get ready...",
+      "wellDone": "Well done. Notice how your body feels now."
+    },
+    "wizard": {
+      "situation": "What happened?",
+      "situationHint": "Describe the situation briefly — where were you, what triggered this?",
+      "thought": "What thought came up?",
+      "thoughtHint": "Write the exact automatic thought, like \"I always fail\" or \"Nobody cares\".",
+      "evidenceFor": "Evidence that supports this thought",
+      "evidenceForHint": "What facts or experiences seem to confirm this thought?",
+      "evidenceAgainst": "Evidence that doesn't fully support it",
+      "evidenceAgainstHint": "What facts, exceptions, or alternative explanations exist?",
+      "balanced": "A more balanced thought",
+      "balancedHint": "Rewrite the thought in a way that is realistic but less punishing.",
+      "reRate": "How strongly do you believe the original thought now?",
+      "next": "Next step",
+      "previous": "Back",
+      "finish": "Complete thought record",
+      "stepOf": "Step {{current}} of {{total}}"
+    },
+    "distortions": {
+      "title": "Which thinking pattern do you notice?",
+      "subtitle": "Tap the one that resonates most. There's no wrong answer.",
+      "allOrNothing": {
+        "name": "All-or-nothing",
+        "description": "Seeing things in black and white — if it's not perfect, it's a failure."
+      },
+      "catastrophizing": {
+        "name": "Catastrophizing",
+        "description": "Jumping to the worst-case scenario without considering other outcomes."
+      },
+      "mindReading": {
+        "name": "Mind reading",
+        "description": "Assuming you know what others think, usually something negative about you."
+      },
+      "shouldStatements": {
+        "name": "Should statements",
+        "description": "Rigid rules about how you or others \"should\" behave, leading to guilt or frustration."
+      },
+      "emotionalReasoning": {
+        "name": "Emotional reasoning",
+        "description": "Believing that because you feel something, it must be true."
+      },
+      "labeling": {
+        "name": "Labeling",
+        "description": "Attaching a fixed label to yourself or others based on one event."
+      },
+      "selectedDistortion": "You selected: {{name}}",
+      "reflectPrompt": "Now, try to rewrite your thought without this pattern. What would a fairer version sound like?"
+    },
+    "sessionSummary": {
+      "title": "Session complete",
+      "exerciseType": "Exercise",
+      "moodShift": "Mood shift",
+      "duration": "Duration",
+      "before": "Before",
+      "after": "After",
+      "quote": "\"Showing up for yourself is the bravest thing you can do.\"",
+      "nextAction": "What's next?",
+      "journalCta": "Reflect in your journal",
+      "dashboardCta": "Back to dashboard",
+      "anotherCta": "Try another exercise"
+    },
+    "recommended": "Recommended for you",
+    "sessionsCompleted": "{{count}} completed"
+  },
+  "meditation": {
+    "title": "Meditation",
+    "subtitle": "Find a moment of stillness. Choose your duration and soundscape.",
+    "duration": "Duration",
+    "soundscape": "Soundscape",
+    "sounds": {
+      "silence": "Silence",
+      "rain": "Rain",
+      "ocean": "Ocean",
+      "forest": "Forest",
+      "whiteNoise": "White noise",
+      "fireplace": "Fireplace"
+    },
+    "start": "Begin",
+    "pause": "Pause",
+    "resume": "Resume",
+    "stop": "End session",
+    "breatheOverlay": "Breathing guide",
+    "sessionComplete": "Session complete",
+    "totalTime": "You meditated for {{minutes}} minutes",
+    "nextAction": "What would you like to do next?",
+    "journalCta": "Journal about this",
+    "cbtCta": "Try a CBT exercise",
+    "dashboardCta": "Back to home",
+    "breatheToggle": "Show breathing guide"
+  },
+  "moodCalendar": {
+    "title": "Mood calendar",
+    "noData": "No mood data for this day",
+    "viewBar": "Bar chart",
+    "viewCalendar": "Calendar"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "alias": "Your alias",
+    "regenerateAlias": "Change alias",
+    "notifications": "Notifications",
+    "comingSoon": "Coming soon",
+    "exportData": "Export your data",
+    "deleteAll": "Delete all my data",
+    "deleteConfirm": "This will permanently remove everything. This cannot be undone.",
+    "privacy": "Privacy notice",
+    "privacyBody": "MindEase stores only an anonymous alias and derived emotional signals. Exports include your journal entries, insights, and completed CBT sessions.",
+    "version": "Version {{version}}"
+  },
+  "crisis": {
+    "heading": "Some people find it helpful to talk to someone",
+    "body": "These services are free, confidential, and available right now.",
+    "icall": "iCall",
+    "vandrevala": "Vandrevala Foundation",
+    "dismiss": "Close"
+  },
+  "timeline": {
+    "title": "Mood timeline",
+    "caption": "Emotional drift is shown in amber when a shift was active.",
+    "empty": "Add journal entries to build your timeline.",
+    "moodValue": "Mood: {{value}}/10",
+    "driftNotice": "A drift flag was active around this entry.",
+    "stableNotice": "This entry was within your stable range."
+  },
+  "safety": {
+    "title": "Safety check-in",
+    "body": "You matter. If talking to someone right now could help, these free services are available."
+  }
+}
